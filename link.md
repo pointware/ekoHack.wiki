@@ -1,0 +1,1 @@
+- https://stackoverflow.com/questions/35699707/how-to-use-python-multiprocessing-module-in-django-view
